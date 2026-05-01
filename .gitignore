@@ -1,0 +1,18 @@
+*/copilot-desktop/
+*/copilot-linux/
+*/Cache/
+*/cache/
+*/logs/
+*/log/
+*/tmp/
+*/temp/
+*/thumbnails/
+*/GPUCache/
+*/Service Worker/
+*/Code/
+*/discord/
+*/chromium/
+*/BraveSoftware/
+*.sqlite
+*.db
+*.log

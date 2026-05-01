@@ -1,0 +1,86 @@
+1777389054295	FirefoxAccounts	TRACE	initializing new storage manager
+1777389054295	FirefoxAccounts	TRACE	starting fetch of json user data
+1777389054302	FirefoxAccounts	TRACE	finished fetch of json user data - took: 7
+1777389054303	FirefoxAccounts	DEBUG	reading secure storage with existing: []
+1777389054303	FirefoxAccounts	TRACE	starting fetch of user data from the login manager
+1777389054325	FirefoxAccounts	DEBUG	secure read fetched items: ["scopedKeys"]
+1777389054325	FirefoxAccounts	TRACE	initializing of new storage manager done
+1777389054328	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Initialized
+1777389054328	FirefoxAccounts	DEBUG	FxAccountsProfileClient: Requested profile
+1777389054328	FirefoxAccounts	DEBUG	getOAuthToken enter
+1777389054328	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1777389054328	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1777389054329	Services.Common.RESTRequest	DEBUG	GET request to https://profile.accounts.firefox.com/v1/profile
+1777389054581	Services.Common.RESTRequest	DEBUG	GET https://profile.accounts.firefox.com/v1/profile 304
+1777389054982	Sync.Status	INFO	Resetting Status.
+1777389054982	Sync.Status	DEBUG	Status.service: undefined => success.status_ok
+1777389054982	Sync.SyncScheduler	TRACE	Setting SyncScheduler policy values to defaults.
+1777389054982	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1777389054982	Sync.Service	INFO	Loading Weave 1.151.0
+1777389054982	Sync.Engine.Clients	DEBUG	Engine constructed
+1777389054983	Sync.Engine.Clients	DEBUG	Resetting clients last sync time
+1777389054987	Sync.Engine.Addons	DEBUG	Engine constructed
+1777389054994	Sync.Engine.Addons	DEBUG	SyncEngine initialized: addons
+1777389054996	Sync.Engine.Passwords	DEBUG	Engine constructed
+1777389054997	Sync.Engine.Passwords	DEBUG	SyncEngine initialized: passwords
+1777389054998	Sync.Engine.Prefs	DEBUG	Engine constructed
+1777389055002	Sync.Engine.Prefs	DEBUG	SyncEngine initialized: prefs
+1777389055004	Sync.Engine.Bookmarks	DEBUG	Engine constructed
+1777389055010	Sync.Engine.Bookmarks	DEBUG	SyncEngine initialized: bookmarks
+1777389055011	Sync.Engine.Forms	DEBUG	Engine constructed
+1777389055014	Sync.Engine.Forms	DEBUG	SyncEngine initialized: forms
+1777389055016	Sync.Engine.History	DEBUG	Engine constructed
+1777389055017	Sync.Engine.History	DEBUG	SyncEngine initialized: history
+1777389055020	Sync.Engine.Tabs	DEBUG	Engine constructed
+1777389055022	Sync.Engine.Tabs	DEBUG	SyncEngine initialized: tabs
+1777389055048	Sync.Engine.Tabs	INFO	Got a bridged engine!
+1777389055050	Sync.Engine.Addresses	DEBUG	Engine constructed
+1777389055116	Sync.Engine.Addresses	DEBUG	SyncEngine initialized: addresses
+1777389055117	Sync.Engine.CreditCards	DEBUG	Engine constructed
+1777389055125	Sync.Engine.CreditCards	DEBUG	SyncEngine initialized: creditcards
+1777389055127	Sync.Engine.Extension-Storage	DEBUG	Engine constructed
+1777389055128	Sync.Engine.Extension-Storage	DEBUG	SyncEngine initialized: extension-storage
+1777389055128	Sync.Engine.Extension-Storage	INFO	Got a bridged engine!
+1777389055128	Sync.Service	INFO	Mozilla/5.0 (X11; Linux x86_64; rv:149.0) Gecko/20100101 Firefox/149.0
+1777389055130	Sync.AddonsReconciler	INFO	Registering as Add-on Manager listener.
+1777389055130	Sync.AddonsReconciler	DEBUG	Adding change listener.
+1777389055130	Sync.Engine.History.Tracker	INFO	Adding Places observer.
+1777389055133	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1777389055133	Sync.Telemetry	WARN	Failed to set sync identifiers in the deletion-request ping: TypeError: can't access property "availableCommands", this._fxai.commands is null
+1777389055134	Sync.Service	DEBUG	User-Agent: Firefox/149.0.2 (Linux x86_64) FxSync/1.151.0.20260407015058.desktop
+1777389055134	Sync.Service	INFO	Starting sync at 2026-04-28 17:10:55 in browser session SX3bahfKQ8GR
+1777389055134	Sync.Service	DEBUG	In sync: should login.
+1777389055134	Sync.Service	INFO	User logged in successfully - verifying login.
+1777389055134	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1777389055134	Sync.SyncAuthManager	DEBUG	unlockAndVerifyAuthState already has (or can fetch) sync keys
+1777389055134	Sync.Status	DEBUG	Status.login: success.login => success.status_ok
+1777389055134	Sync.Status	DEBUG	Status.service: success.status_ok => error.login.failed
+1777389055134	Sync.Service	DEBUG	Fetching unlocked auth state returned success.status_ok
+1777389055134	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1777389055134	Sync.SyncAuthManager	INFO	Getting sync key
+1777389055134	FirefoxAccounts	DEBUG	getOAuthToken enter
+1777389055135	FirefoxAccounts	TRACE	getCachedToken returning cached token
+1777389055135	FirefoxAccounts	DEBUG	getOAuthToken returning a cached token
+1777389055135	Sync.SyncAuthManager	INFO	Getting a sync token from: https://token.services.mozilla.com/1.0/sync/1.5
+1777389055135	Sync.SyncAuthManager	DEBUG	Getting a token using OAuth
+1777389055135	Services.Common.TokenServerClient	DEBUG	Beginning OAuth token exchange: https://token.services.mozilla.com/1.0/sync/1.5
+1777389055135	Services.Common.RESTRequest	DEBUG	GET request to https://token.services.mozilla.com/1.0/sync/1.5
+1777389055135	Services.Common.RESTRequest	DEBUG	GET https://token.services.mozilla.com/1.0/sync/1.5 failed: 2152071198 - 
+1777389055136	Sync.SyncAuthManager	ERROR	Non-authentication error in _fetchTokenForUser: TokenServerClientNetworkError({"error":{}})(resource://services-common/tokenserverclient.sys.mjs:28:36) JS Stack trace: TokenServerClientNetworkError@tokenserverclient.sys.mjs:51:16
+_tokenServerExchangeRequest@tokenserverclient.sys.mjs:235:13
+1777389055136	Sync.Status	DEBUG	Status.login: success.status_ok => error.login.reason.network
+1777389055136	Sync.Status	DEBUG	Status.service: error.login.failed => error.login.failed
+1777389055136	Sync.SyncAuthManager	INFO	Failed to fetch the cluster URL: TokenServerClientNetworkError({"error":{}})(resource://services-common/tokenserverclient.sys.mjs:28:36) JS Stack trace: TokenServerClientNetworkError@tokenserverclient.sys.mjs:51:16
+_tokenServerExchangeRequest@tokenserverclient.sys.mjs:235:13
+1777389055136	Sync.Service	DEBUG	verifyLogin failed: TokenServerClientNetworkError({"error":{}})(resource://services-common/tokenserverclient.sys.mjs:28:36) JS Stack trace: TokenServerClientNetworkError@tokenserverclient.sys.mjs:51:16
+_tokenServerExchangeRequest@tokenserverclient.sys.mjs:235:13
+1777389055136	Sync.Status	DEBUG	Status.login: error.login.reason.network => error.login.reason.network
+1777389055136	Sync.Status	DEBUG	Status.service: error.login.failed => error.login.failed
+1777389055136	Sync.ErrorHandler	ERROR	Sync encountered a login error
+1777389055136	Sync.SyncScheduler	DEBUG	Clearing sync triggers and the global score.
+1777389055137	Sync.SyncScheduler	DEBUG	Next sync in 600000 ms. (why=schedule)
+1777389055137	Sync.Service	DEBUG	Exception calling WrappedLock: Error: Login failed: error.login.reason.network(resource://services-sync/service.sys.mjs:1061:15) JS Stack trace: onNotify@service.sys.mjs:1061:15
+1777389055137	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent
+1777389055137	Sync.Service	DEBUG	Not syncing: login returned false.
+1777389055137	Sync.Telemetry	WARN	Failed to set sync identifiers in the deletion-request ping: TypeError: can't access property "availableCommands", this._fxai.commands is null
+1777389055137	FirefoxAccounts	TRACE	not checking freshness of profile as it remains recent

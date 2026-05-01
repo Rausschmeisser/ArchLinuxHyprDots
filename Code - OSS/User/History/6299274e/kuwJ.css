@@ -1,0 +1,24 @@
+/* ---- Blue Theme (rgb(0,0,255) based) ---- */
+
+@define-color foreground #66A3FF;     /* helles Blau für Text */
+@define-color background #000033;     /* sehr dunkles Blau */
+@define-color background-alt rgba(0,0,80,0.25);
+@define-color cursor #66A3FF;
+
+/* 16‑Farben‑Palette */
+@define-color color0  #00001A;  /* sehr dunkel */
+@define-color color1  #000033;
+@define-color color2  #000066;
+@define-color color3  #000099;
+@define-color color4  #0000CC;
+@define-color color5  #0000FF;  /* Primärfarbe */
+@define-color color6  #0033FF;
+@define-color color7  #3366FF;
+@define-color color8  #6699FF;
+@define-color color9  #99BBFF;
+@define-color color10 #66A3FF;
+@define-color color11 #3399FF;
+@define-color color12 #1A75FF;  /* ideal für Text */
+@define-color color13 #4D94FF;  /* Text‑Alt */
+@define-color color14 #80B3FF;
+@define-color color15 #B3D1FF;

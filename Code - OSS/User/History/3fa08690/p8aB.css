@@ -1,0 +1,236 @@
+/* ---------------------------------------------------
+   GLOBAL COLORS & ACCENTS
+--------------------------------------------------- */
+:root {
+    --spice-text: #ffffff !important;
+    --spice-subtext: #cccccc !important;
+    --spice-accent: rgb(0,0,255) !important;
+    --spice-highlight: rgba(0,0,255,0.12) !important;
+    --spice-selected-row: rgba(0,0,255,0.12) !important;
+    --spice-progress-fg: rgb(0,0,255) !important;
+}
+
+/* ---------------------------------------------------
+   BACKGROUND – CLEAN GLASS
+--------------------------------------------------- */
+.main-root,
+.main-view-container,
+.Root__main-view {
+    background: rgba(0, 0, 0, 0) !important;
+    backdrop-filter: blur(22px) !important;
+}
+
+/* ---------------------------------------------------
+   TOP FADE – SMOOTH
+--------------------------------------------------- */
+.main-home-homeHeader,
+.main-entityHeader-container {
+    position: relative !important;
+}
+
+.main-home-homeHeader::after,
+.main-entityHeader-container::after {
+    content: "" !important;
+    position: absolute !important;
+    bottom: -20px !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 80px !important;
+    background: rgba(0,0,0,0.0) !important;
+    pointer-events: none !important;
+    z-index: 5 !important;
+}
+
+/* ---------------------------------------------------
+   PLAYER – UNTEN IN DER MITTE (NICHT ÜBERLAPPEND)
+--------------------------------------------------- */
+.main-nowPlayingBar-container {
+    position: fixed !important;
+    bottom: 80px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+    width: 50% !important;
+    border-radius: 20px !important;
+
+    background: rgba(0,0,60,0.40) !important;
+    backdrop-filter: blur(7px) !important;
+
+    border: 3px solid rgb(0,0,255) !important;
+    box-shadow:
+        0 20px 60px rgba(0,0,255,0.45),
+        0 0 22px rgba(0,0,255,0.30) inset !important;
+
+    z-index: 9999 !important;
+}
+
+/* Player Icons → Weiß */
+.main-nowPlayingBar-container svg {
+    color: #0000ff !important;
+}
+
+/* Fortschrittsanzeige → Blau */
+.progress-bar__fg {
+    background-color: rgb(0,0,255) !important;
+}
+.progress-bar__bg {
+    background-color: rgba(0,0,255,0.15) !important;
+}
+
+/* ---------------------------------------------------
+   SEARCH BAR – OBEN (STANDARDPOSITION)
+--------------------------------------------------- */
+.main-topBar-container {
+    position: fixed !important;
+    top: 0 !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+
+    width: 60% !important;
+    border-radius: 16px !important;
+
+    background: rgba(0,0,0,0.25) !important;
+    backdrop-filter: blur(20px) !important;
+
+    border: 2px solid rgba(0,0,255,0.25) !important;
+    box-shadow: 0 10px 35px rgba(0,0,255,0.25) !important;
+
+    z-index: 9999 !important;
+}
+
+/* ---------------------------------------------------
+   SIDEBAR FLOATING
+--------------------------------------------------- */
+.main-navBar-navBar {
+    background: rgba(0,0,0,0.25) !important;
+    backdrop-filter: blur(20px) !important;
+
+    border-right: 2px solid rgba(0,0,255,0.25) !important;
+    border-radius: 20px !important;
+
+    margin: 15px !important;
+    height: calc(100% - 30px) !important;
+
+    box-shadow: 0 15px 45px rgba(0,0,255,0.25) !important;
+}
+
+/* ---------------------------------------------------
+   CENTER – VOLLBILD, WIE AM ANFANG
+--------------------------------------------------- */
+.main-gridContainer-gridContainer {
+    display: block !important;
+    width: 100% !important;
+    padding: 20px !important;
+}
+
+/* ---------------------------------------------------
+   CARDS FLOATING
+--------------------------------------------------- */
+.main-card-card {
+    background: rgba(255,255,255,0.03) !important;
+    border: 1px solid rgba(255,255,255,0.05) !important;
+    border-radius: 16px !important;
+    backdrop-filter: blur(12px) !important;
+    transition: 0.2s ease !important;
+    box-shadow: 0 10px 30px rgba(0,0,255,0.15) !important;
+}
+
+.main-card-card:hover {
+    background: rgba(0,0,255,0.08) !important;
+    border-color: rgba(0,0,255,0.25) !important;
+    transform: translateY(-6px) !important;
+    box-shadow: 0 18px 45px rgba(0,0,255,0.25) !important;
+}
+
+/* ---------------------------------------------------
+   QUEUE – SCHÖN & LESBAR
+--------------------------------------------------- */
+.main-trackList-trackListRow {
+    background: rgba(255,255,255,0.05) !important;
+    border-radius: 16px !important;
+    margin-bottom: 10px !important;
+    padding: 12px !important;
+    backdrop-filter: blur(18px) !important;
+    transition: 0.2s ease !important;
+    box-shadow:
+        0 10px 28px rgba(0,0,255,0.22),
+        0 0 14px rgba(0,0,255,0.18) inset !important;
+}
+
+.main-trackList-trackListRow:hover {
+    background: rgba(0,0,255,0.15) !important;
+    border: 5px solid rgba(0,0,255,0.35) !important;
+    transform: translateY(+7px) !important;
+    box-shadow:
+        0 16px 38px rgba(0,0,255,0.30),
+        0 0 18px rgba(0,0,255,0.25) inset !important;
+}
+
+/* ---------------------------------------------------
+   LIBRARY FLOATING
+--------------------------------------------------- */
+.main-yourLibraryX-header {
+    background: rgba(255,255,255,0.03) !important;
+    border: 1px solid rgba(255,255,255,0.06) !important;
+    border-radius: 16px !important;
+    margin: 10px !important;
+    padding: 10px !important;
+    backdrop-filter: blur(14px) !important;
+    box-shadow: 0 10px 32px rgba(0,0,255,0.18) !important;
+}
+
+.main-yourLibraryX-listItem {
+    background: rgba(255,255,255,0.03) !important;
+    border: 2px solid rgba(255,255,255,0.05) !important;
+    border-radius: 15px !important;
+    margin-bottom: 10px !important;
+    padding: 10px !important;
+    backdrop-filter: blur(10px) !important;
+    transition: 0.2s ease !important;
+    box-shadow: 0 10px 32px rgba(0,0,255,0.12) !important;
+}
+
+.main-yourLibraryX-listItem:hover {
+    background: rgba(0,0,255,0.10) !important;
+    border-color: rgba(0,0,255,0.25) !important;
+    transform: translateX(5px) !important;
+    box-shadow: 0 15px 32px rgba(0,0,255,0.22) !important;
+}
+
+/* ---------------------------------------------------
+   COVER & PROFILE IMAGES
+--------------------------------------------------- */
+.main-cardImage-image,
+.main-avatar-image,
+.main-entityHeader-image,
+img {
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+    background: transparent !important;
+    border-radius: 15px !important;
+}
+
+/* ---------------------------------------------------
+   HOVER FIX
+--------------------------------------------------- */
+button:hover,
+a:hover,
+span:hover {
+    border-color: rgba(0,0,255,0.25) !important;
+}
+
+
+.main-topBar-upgradeButton,
+.main-upgradeButton-button,
+.desktop-ad-container,
+.main-leaderboard-ad,
+.main-billboard-ad,
+.main-heroCard-heroCard,
+.main-heroCard-heroCardWrapper,
+.main-entityHeader-adContainer,
+.main-entityHeader-advertising,
+.main-entityHeader-advertisingContainer,
+.main-entityHeader-advertisingBadge,
+.main-entityHeader-advertisingText,
+.main-entityHeader-advertisingLink {
+    display: none !important;
+}

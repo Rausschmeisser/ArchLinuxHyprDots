@@ -1,0 +1,20 @@
+{
+  "name": "copilot-desktop",
+  "title": "Copilot Desktop",
+  "description": "Unofficial Web app for Microsoft Copilot",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron .",
+    "start-tray": "electron . --tray",
+    },
+  "build": {
+    "asar": false,
+    "linux": {
+      "target": [
+	      "dir"
+      ],
+      "category": "Utility",
+      "artifactName": "${name}_${version}_linux.${ext}"
+    }
+  }
+}

@@ -1,0 +1,16 @@
+2026/04/29-15:36:46.415 265c Reusing MANIFEST /home/jonah/.config/whatsapp-linux/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/MANIFEST-000001
+2026/04/29-15:36:46.416 265c Recovering log #368
+2026/04/29-15:36:46.484 265c Reusing old log /home/jonah/.config/whatsapp-linux/IndexedDB/https_web.whatsapp.com_0.indexeddb.leveldb/000368.log 
+2026/04/29-15:36:54.300 265c Level-0 table #379: started
+2026/04/29-15:36:54.324 265c Level-0 table #379: 1127738 bytes OK
+2026/04/29-15:36:54.326 265c Delete type=0 #368
+2026/04/29-15:36:57.070 263c Compacting 1@1 + 7@2 files
+2026/04/29-15:36:57.212 263c Generated table #380@1: 82613 keys, 2230330 bytes
+2026/04/29-15:36:57.345 263c Generated table #381@1: 78045 keys, 2285455 bytes
+2026/04/29-15:36:57.378 263c Generated table #382@1: 2863 keys, 2153639 bytes
+2026/04/29-15:36:57.464 263c Generated table #383@1: 21784 keys, 2226638 bytes
+2026/04/29-15:36:57.510 263c Generated table #384@1: 8914 keys, 2133562 bytes
+2026/04/29-15:36:57.644 263c Generated table #385@1: 96257 keys, 2246148 bytes
+2026/04/29-15:36:57.666 263c Generated table #386@1: 12889 keys, 477545 bytes
+2026/04/29-15:36:57.667 263c Compacted 1@1 + 7@2 files => 13753317 bytes
+2026/04/29-15:36:57.668 263c compacted to: files[ 0 0 7 0 0 0 0 ]

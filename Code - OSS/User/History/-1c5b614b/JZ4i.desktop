@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=Microsoft Copilot
+Comment=Microsoft Copilot Desktop Client
+Exec=/usr/bin/env fish -c "cd /home/jonah/P/copilot-linux && npm start"
+Icon=/home/jonah/P/copilot-linux/icon.png
+Terminal=false
+Type=Application
+Categories=Utility;AI;Internet;
+StartupNotify=true

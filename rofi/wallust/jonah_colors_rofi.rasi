@@ -1,0 +1,58 @@
+* {
+    /* ACTIVE STATES – helles, kräftiges Blau */
+    active-background: #3A5BFF;   /* helles Blau */
+    active-foreground: #FFFFFF;
+
+    /* NORMAL STATES – dunkles Blau / Schwarzblau */
+    normal-background: #000015;   /* sehr dunkles Blau */
+    normal-foreground: #FFFFFF;
+
+    /* URGENT – magenta-blau für Kontrast */
+    urgent-background: #6A2BFF;   /* violett-blau */
+    urgent-foreground: #FFFFFF;
+
+    /* ALTERNATE – leicht abweichende Blautöne */
+    alternate-active-background: #4A6CFF;
+    alternate-active-foreground: #FFFFFF;
+
+    alternate-normal-background: #000020;
+    alternate-normal-foreground: #FFFFFF;
+
+    alternate-urgent-background: #1A0033;
+    alternate-urgent-foreground: #FFFFFF;
+
+    /* SELECTED – helles, gut sichtbares Blau */
+    selected-active-background: #3A5BFF;
+    selected-active-foreground: #000000;
+
+    selected-normal-background: #3A5BFF;
+    selected-normal-foreground: #000000;
+
+    selected-urgent-background: #3A5BFF;
+    selected-urgent-foreground: #000000;
+
+    /* GLOBAL BACKGROUND */
+    background-color: #000010;
+    background: rgba(0, 0, 40, 0.7);
+    foreground: #FFFFFF;
+    border-color: #3A5BFF;
+
+    /* FULL BLUE COLOR PALETTE (0–15) */
+    color0:  #0A0A2A;  /* sehr dunkel */
+    color1:  #1A1AFF;  /* kräftiges Blau */
+    color2:  #334BFF;  /* helleres Blau */
+    color3:  #4A6CFF;  /* pastelligeres Blau */
+    color4:  #3A5BFF;  /* Hauptblau */
+    color5:  #6A2BFF;  /* violett-blau */
+    color6:  #2A8CFF;  /* cyan-blau */
+    color7:  #AAB8FF;  /* sehr helles Blau */
+
+    color8:  #0F0F3A;  /* dunkler */
+    color9:  #2A2AFF;  /* kräftiger */
+    color10: #4A6CFF;  /* hell */
+    color11: #6A8CFF;  /* pastell */
+    color12: #3A5BFF;  /* Hauptblau */
+    color13: #6A2BFF;  /* violett-blau */
+    color14: #2A8CFF;  /* cyan-blau */
+    color15: #DDE5FF;  /* fast weiß-blau */
+}

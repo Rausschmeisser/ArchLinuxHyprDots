@@ -1,0 +1,176 @@
+/* ---------------------------------------------------
+   GLOBAL COLORS & ACCENTS
+--------------------------------------------------- */
+:root {
+    --spice-text: #ffffff !important;
+    --spice-subtext: #cccccc !important;
+    --spice-accent: rgb(0,0,255) !important;
+    --spice-highlight: rgba(0,0,255,0.15) !important; /* leichter, transparenter Hover */
+    --spice-selected-row: rgba(0,0,255,0.12) !important;
+    --spice-progress-fg: rgb(0,0,255) !important;
+}
+
+/* ---------------------------------------------------
+   TRANSPARENT GLASS BACKGROUND
+--------------------------------------------------- */
+.main-root,
+.main-view-container,
+.Root__main-view {
+    background: rgba(0,0,0,0.10) !important;
+    backdrop-filter: blur(22px) !important;
+}
+
+/* ---------------------------------------------------
+   FLOATING PLAYER (sichtbarer, dicker blauer Border)
+--------------------------------------------------- */
+.main-nowPlayingBar-container {
+    position: fixed !important;
+    bottom: 20px !important;
+    left: 50% !important;
+    transform: translateX(-50%) !important;
+
+    width: 92% !important;
+    border-radius: 20px !important;
+
+    background: rgba(0,0,60,0.40) !important;
+    backdrop-filter: blur(25px) !important;
+
+    border: 3px solid rgb(0,0,255) !important; /* dicker, klarer Border */
+    box-shadow: 0 12px 55px rgba(0,0,255,0.40) !important;
+
+    z-index: 9999 !important;
+}
+
+/* PLAYER ICONS → BLAU */
+.main-nowPlayingBar-container svg {
+    color: rgb(0,0,255) !important;
+}
+
+/* Fortschrittsanzeige → Blau */
+.progress-bar__fg {
+    background-color: rgb(0,0,255) !important;
+}
+.progress-bar__bg {
+    background-color: rgba(0,0,255,0.15) !important;
+}
+
+/* ---------------------------------------------------
+   ROUND CORNERS EVERYWHERE (wirklich transparent)
+--------------------------------------------------- */
+img,
+.main-cardImage-image,
+.main-avatar-image,
+.main-entityHeader-image,
+.main-yourLibraryX-listItem img {
+    border-radius: 16px !important;
+    background-color: transparent !important;
+    background: transparent !important;
+}
+
+/* Spotify überschreibt manchmal → wir erzwingen Transparenz */
+.main-cardImage-image,
+.main-avatar-image {
+    mask-image: none !important;
+    -webkit-mask-image: none !important;
+}
+
+/* ---------------------------------------------------
+   CARDS (clean, transparent, modern)
+--------------------------------------------------- */
+.main-card-card {
+    background: rgba(255,255,255,0.03) !important;
+    border: 1px solid rgba(255,255,255,0.05) !important;
+    border-radius: 16px !important;
+    backdrop-filter: blur(12px) !important;
+    transition: 0.2s ease !important;
+}
+
+.main-card-card:hover {
+    background: rgba(0,0,255,0.08) !important;
+    border-color: rgba(0,0,255,0.25) !important;
+    transform: translateY(-3px) !important;
+}
+
+/* ---------------------------------------------------
+   LIBRARY (eingeklappt + ausgeklappt NEU & CLEAN)
+--------------------------------------------------- */
+.main-yourLibraryX-header {
+    background: rgba(255,255,255,0.03) !important;
+    border: 1px solid rgba(255,255,255,0.06) !important;
+    border-radius: 16px !important;
+    margin: 10px !important;
+    padding: 12px !important;
+    backdrop-filter: blur(14px) !important;
+}
+
+.main-yourLibraryX-header svg {
+    color: rgba(255,255,255,0.85) !important;
+    transition: 0.2s ease !important;
+}
+
+.main-yourLibraryX-header:hover svg {
+    color: rgb(0,0,255) !important;
+}
+
+.main-yourLibraryX-list {
+    margin-top: 12px !important;
+    padding: 0 10px !important;
+}
+
+.main-yourLibraryX-listItem {
+    background: rgba(255,255,255,0.03) !important;
+    border: 1px solid rgba(255,255,255,0.05) !important;
+    border-radius: 14px !important;
+    margin-bottom: 8px !important;
+    padding: 10px !important;
+    backdrop-filter: blur(10px) !important;
+    transition: 0.2s ease !important;
+}
+
+.main-yourLibraryX-listItem:hover {
+    background: rgba(0,0,255,0.10) !important;
+    border-color: rgba(0,0,255,0.25) !important;
+    transform: translateX(4px) !important;
+}
+
+/* ---------------------------------------------------
+   GLOBAL HOVER COLORS (leichtes, transparentes Blau)
+--------------------------------------------------- */
+*:hover {
+    --spice-highlight: rgba(0,0,255,0.15) !important;
+}
+
+/* ---------------------------------------------------
+   PLAY/PAUSE BUTTON (clean, modern)
+--------------------------------------------------- */
+.main-playPauseButton-button {
+    background-color: rgba(0,0,255,0.85) !important;
+    color: #ffffff !important;
+    border-radius: 50% !important;
+    box-shadow: 0 0 18px rgba(0,0,255,0.45) !important;
+}
+
+.main-playPauseButton-button:hover {
+    transform: scale(1.05) !important;
+    background-color: rgba(0,0,255,0.95) !important;
+    box-shadow: 0 0 18px rgba(0,0,255,0.55) !important;
+}
+
+/* ---------------------------------------------------
+   REMOVE ALL ADS (wirklich ALLES)
+--------------------------------------------------- */
+.main-topBar-upgradeButton,
+.main-upgradeButton-button,
+.desktop-ad-container,
+.main-leaderboard-ad,
+.main-billboard-ad,
+.main-heroCard-heroCard,
+.main-heroCard-heroCardWrapper,
+.main-entityHeader-adContainer,
+.main-entityHeader-advertising,
+.main-entityHeader-advertisingContainer,
+.main-entityHeader-advertisingBadge,
+.main-entityHeader-advertisingText,
+.main-entityHeader-advertisingLink {
+    display: none !important;
+}

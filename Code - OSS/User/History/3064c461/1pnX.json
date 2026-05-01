@@ -1,0 +1,41 @@
+{
+  "name": "linuxcopilot",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
+{
+  "name": "copilot-desktop",
+  "title": "Copilot Desktop",
+  "description": "Unofficial Web app for Microsoft Copilot",
+  "main": "index.js",
+  "scripts": {
+    "start": "electron .",
+    "start-tray": "electron . --tray",
+    "build": "electron-builder --publish never",
+    "screenshot": "TEST_SCREENSHOT=1 electron ."
+  },
+  "build": {
+    "asar": false,
+    "linux": {
+      "target": [
+	      "dir"
+      ],
+      "category": "Utility",
+      "artifactName": "${name}_${version}_linux.${ext}"
+    },
+  },
+  }
+  "devDependencies": {
+    "electron": "^40.2.1",
+    "electron-builder": "^26.7.0",
+    "electron-package": "^0.1.0"
+  }
+}

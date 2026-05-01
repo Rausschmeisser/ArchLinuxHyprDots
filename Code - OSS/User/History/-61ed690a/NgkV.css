@@ -1,0 +1,21 @@
+/* Beispiel: Scrollbars dunkler machen */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #444;
+  border-radius: 4px;
+}
+
+/* Beispiel: Chatliste kompakter */
+._ak8l {
+  padding-top: 4px !important;
+  padding-bottom: 4px !important;
+}
+
+/* Beispiel: Hintergrund leicht abdunkeln */
+body {
+  background-color: #111 !important;
+  font-family: "JetBrains Mono", monospace !important;
+}*

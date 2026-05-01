@@ -1,0 +1,3 @@
+2026/05/01-18:16:15.045 3298b Reusing MANIFEST /home/jonah/.config/Code - OSS/Local Storage/leveldb/MANIFEST-000001
+2026/05/01-18:16:15.052 3298b Recovering log #3
+2026/05/01-18:16:15.053 3298b Reusing old log /home/jonah/.config/Code - OSS/Local Storage/leveldb/000003.log 

@@ -1,0 +1,14 @@
+/* Haupt-Hintergrund */
+.main-root {
+    background-color: rgba(0, 0, 0, 0) !important; /* 30% Deckkraft */
+}
+
+/* Sidebar-Hintergrund */
+.main-navBar-navBar {
+    background-color: rgba(0, 0, 0, 0) !important;
+}
+
+/* Content-Bereich */
+.main-view-container {
+    background-color: rgba(0, 0, 0, 0) !important;
+}

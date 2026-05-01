@@ -1,0 +1,52 @@
+/* Haupt-Hintergrund */
+.main-root {
+    background-color: rgba(255, 255, 255, 0) !important; /* 30% Deckkraft */
+}
+
+/* Sidebar-Hintergrund */
+.main-navBar-navBar {
+    background-color: rgba(255, 255, 255, 0) !important;
+}
+
+/* Content-Bereich */
+.main-view-container {
+    background-color: rgba(255, 255, 255, 0) !important;
+}
+
+/* PLAYER OBEN */
+.main-nowPlayingBar-container {
+    position: top !important;
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    z-index: 9999 !important;
+}
+
+/* SUCHLEISTE UNTEN – alle relevanten Container */
+.main-topBar-container,
+.main-topBar-topbarContent,
+.main-topBar-header {
+    position: bottom !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    height: 64px !important;
+    z-index: 9998 !important;
+
+    display: flex !important;
+    align-items: center !important;
+    background-color: var(--spice-main) !important;
+}
+
+/* Inhalt verschieben */
+.main-view-container {
+    padding-top: 90px !important;   /* Platz für Player */
+    padding-bottom: 70px !important; /* Platz für Suchleiste */
+}
+
+/* Verhindert, dass Spotify versucht, die TopBar oben zu rendern */
+.main-topBar-container > *,
+.main-topBar-topbarContent > *,
+.main-topBar-header > * {
+    position: relative !important;
+}

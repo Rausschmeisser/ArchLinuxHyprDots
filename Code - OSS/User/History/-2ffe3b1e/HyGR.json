@@ -1,0 +1,25 @@
+{
+  "bar.customModules.storage.paths": [
+    "/"
+  ],
+  "theme.font.name": "JetBrains Mono",
+  "theme.font.label": "JetBrains Mono ExtraBold",
+  "hyprpanel.restartAgs": true,
+  "theme.bar.menus.monochrome": true,
+  "wallpaper.image": "/home/jonah/Bilder/wallpapers/wallpaper.jpg",
+  "theme.bar.menus.text": "#ffffff",
+  "theme.bar.menus.dimtext": "#0000ff",
+  "theme.matugen_settings.mode": "dark",
+  "theme.bar.transparent": true,
+  "theme.bar.background": "#0000ff",
+  "theme.bar.buttons.style": "default",
+  "theme.bar.buttons.borderColor": "#0000ff",
+  "theme.bar.floating": true,
+  "theme.bar.location": "top",
+  "bar.autoHide": "never",
+  "theme.bar.buttons.enableBorders": false,
+  "theme.bar.enableShadow": true,
+  "menus.media.hideAlbum": true,
+  "theme.bar.menus.menu.dashboard.profile.name": "#0000ff",
+  "theme.bar.menus.menu.dashboard.background.color": "#11111b"
+}

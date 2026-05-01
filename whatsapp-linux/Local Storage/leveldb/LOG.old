@@ -1,0 +1,6 @@
+2026/04/29-15:34:16.494 a96 Reusing MANIFEST /home/jonah/.config/whatsapp-linux/Local Storage/leveldb/MANIFEST-000001
+2026/04/29-15:34:16.514 a96 Recovering log #17
+2026/04/29-15:34:16.515 a96 Reusing old log /home/jonah/.config/whatsapp-linux/Local Storage/leveldb/000017.log 
+2026/04/29-15:35:16.519 a96 Level-0 table #21: started
+2026/04/29-15:35:16.522 a96 Level-0 table #21: 16196 bytes OK
+2026/04/29-15:35:16.523 a96 Delete type=0 #17

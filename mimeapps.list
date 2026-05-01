@@ -1,0 +1,22 @@
+[Default Applications]
+inode/directory=thunar.desktop
+application/x-wayland-gnome-saved-search=thunar.desktop
+application/octet-stream=code-oss.desktop
+x-scheme-handler/mailto=userapp-Thunderbird-DU42N3.desktop
+message/rfc822=userapp-Thunderbird-DU42N3.desktop
+x-scheme-handler/mid=userapp-Thunderbird-DU42N3.desktop
+x-scheme-handler/webcal=userapp-Thunderbird-T8A4N3.desktop
+text/calendar=userapp-Thunderbird-T8A4N3.desktop
+application/x-extension-ics=userapp-Thunderbird-T8A4N3.desktop
+x-scheme-handler/webcals=userapp-Thunderbird-T8A4N3.desktop
+
+[Added Associations]
+text/plain=code-oss.desktop;
+application/x-zerosize=code-oss.desktop;
+application/x-shellscript=code-oss.desktop;userapp-bash-8FMCN3.desktop;
+application/json=code-oss.desktop;
+application/octet-stream=code-oss.desktop;
+x-scheme-handler/mailto=userapp-Thunderbird-DU42N3.desktop;
+x-scheme-handler/mid=userapp-Thunderbird-DU42N3.desktop;
+x-scheme-handler/webcal=userapp-Thunderbird-T8A4N3.desktop;
+x-scheme-handler/webcals=userapp-Thunderbird-T8A4N3.desktop;

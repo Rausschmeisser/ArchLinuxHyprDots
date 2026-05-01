@@ -1,0 +1,10 @@
+"workspaces" {
+  "show_icons": false,              // keine Icons → nur Nummern
+  "show_number": true,              // Nummern anzeigen
+  "persistent_workspaces": 6,       // 1–6 immer sichtbar
+  "dynamic_workspaces": true,       // 7+ nur wenn belegt
+  "active_indicator": "underline",  // oder "border", "block"
+  "inactive_opacity": 0.6,          // optional
+  "spacing": 6,                     // optional: Abstand
+  "wrap": false                     // optional: kein Wrap-Around
+}

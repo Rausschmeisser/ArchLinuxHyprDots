@@ -1,0 +1,9 @@
+[Desktop Entry]
+Name=WhatsApp
+Comment=Unofficial WhatsApp Desktop Client
+Exec=/usr/bin/env fish -c "cd /home/jonah/Projekte/whatsapp-linux && npm start"
+Icon=/home/jonah/Projekte/whatsapp-linux/icon.png
+Terminal=true
+Type=Application
+Categories=Network;Chat;InstantMessaging;
+StartupNotify=true

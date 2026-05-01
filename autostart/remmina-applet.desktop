@@ -1,0 +1,9 @@
+[Desktop Entry]
+Version=1.0
+Name=Remmina‐Applet
+Comment=Über das Applet‐Menü mit entfernter Arbeitsfläche verbinden
+Icon=org.remmina.Remmina
+Exec=remmina -i
+Terminal=false
+Type=Application
+Hidden=false
